@@ -3,6 +3,8 @@ import pandas as pd
 import json
 import random
 
+import utils.transport
+import utils.session
 with open('Data.json', 'r') as f:
     data = json.load(f)
 
